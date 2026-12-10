@@ -6,7 +6,7 @@ I'm a software engineer focused on AI and backend systems, and I recently gradua
 
 ## Experience
 
-**Data Analytics Intern, [Cashku](https://cashku.my)** (Malaysian fintech) · Nov 2025 – Feb 2026
+**Software Engineering Intern, [Cashku](https://cashku.my)** (Malaysian fintech) · Nov 2025 – Feb 2026
 
 - Built a Go pipeline that collects factsheets for 621 funds from 34 fund houses (worker pool, retries with backoff, SHA-256 dedup)
 - Deployed it on AWS (Fargate, Lambda, S3, Postgres), with Claude on Bedrock extracting structured data from the PDFs
