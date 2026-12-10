@@ -1,7 +1,6 @@
 # Hi, I'm Miguel
 
-AI and backend engineer and Ray contributor (4 merged PRs). Software Engineering graduate from Monash University Malaysia.
-I build LLM agents, retrieval systems and distributed backends in Python and Go, and I measure whether they work.
+I'm a software engineer focused on AI and backend systems, and I recently graduated from Monash University Malaysia. I mostly build LLM agents, search systems and backend services in Python and Go. I also contribute to Ray, with 4 merged PRs so far.
 
 [LinkedIn](https://www.linkedin.com/in/miguel-andre-varilla-383992279/)
 
