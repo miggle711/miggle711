@@ -34,13 +34,13 @@ In review: Ray Serve [#68195](https://github.com/ray-project/ray/pull/68195), Ra
 **[Shopwise](https://github.com/miggle711/shopwise)**: an ecommerce shopping agent (LangGraph, FastAPI, Elasticsearch, Redis, Postgres, Gemini) with search, cart, checkout and long-term customer memory.
 Measured retrieval quality (nDCG) to choose the search design, fixed memory extraction so stated preferences are saved (0/5 → 5/5), and cut the first request after a cold start from 30 s to 5 s. 290+ tests.
 
+**[pycodekg](https://github.com/miggle711/pycodekg)**: builds a knowledge graph of a Python repository (calls, inheritance, imports, tests) and uses the code a patch changes to pick the context an LLM sees when it writes unit tests.
+Final-year research project with three teammates, graded High Distinction. In our fork of Meta's [TestGenEval](https://github.com/miggle711/testgeneval), I added mutation scoring scoped to the changed function and built the pipeline that runs generation and evaluation on Monash's M3 GPU cluster (vLLM, Apptainer, Slurm).
+
 **[Axon](https://github.com/miggle711/Axon)**: a distributed AI agent orchestration framework in Go, with a task queue built from scratch on Redis.
 Throughput scales almost linearly with workers: 8.8 runs/s with 1 worker, 34.5 runs/s with 4.
 
 **[toolcall-grpo](https://github.com/miggle711/toolcall-grpo)**: GRPO vs SFT for function calling on a 1.5B model. SFT won, reported with confidence intervals across 3 seeds.
-
-**[pycodekg](https://github.com/miggle711/pycodekg)**: builds a knowledge graph of a Python repository (calls, inheritance, imports, tests) and uses the code a patch changes to pick the context an LLM sees when it writes unit tests.
-Final-year research project with three teammates, graded High Distinction. In our fork of Meta's [TestGenEval](https://github.com/miggle711/testgeneval), I added mutation scoring scoped to the changed function and built the pipeline that runs generation and evaluation on Monash's M3 GPU cluster (vLLM, Apptainer, Slurm).
 
 **[high-throughput-payments](https://github.com/miggle711/high-throughput-payments)**: Go microservices over Kafka with Postgres and Stripe, using a transactional outbox, idempotent consumers and saga-style compensation.
 
