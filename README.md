@@ -2,7 +2,7 @@
 
 I'm a software engineer focused on AI and backend systems, and I recently graduated from Monash University Malaysia. I mostly build LLM agents, search systems and backend services in Python and Go. I also contribute to Ray, with 4 merged PRs so far.
 
-[LinkedIn](https://www.linkedin.com/in/miguel-andre-varilla-383992279/)
+**I'm currently looking for AI or backend engineering roles.** The best way to reach me is [LinkedIn](https://www.linkedin.com/in/miguel-andre-varilla-383992279/).
 
 ## Experience
 
