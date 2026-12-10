@@ -37,8 +37,7 @@ Measured retrieval quality (nDCG) to choose the search design, fixed memory extr
 **[pycodekg](https://github.com/miggle711/pycodekg)**: builds a knowledge graph of a Python repository (calls, inheritance, imports, tests) and uses the code a patch changes to pick the context an LLM sees when it writes unit tests.
 Final-year research project with three teammates, graded High Distinction. In our fork of Meta's [TestGenEval](https://github.com/miggle711/testgeneval), I added mutation scoring scoped to the changed function and built the pipeline that runs generation and evaluation on Monash's M3 GPU cluster (vLLM, Apptainer, Slurm).
 
-**[Axon](https://github.com/miggle711/Axon)**: a distributed AI agent orchestration framework in Go, with a task queue built from scratch on Redis.
-Throughput scales almost linearly with workers: 8.8 runs/s with 1 worker, 34.5 runs/s with 4.
+**[Axon](https://github.com/miggle711/Axon)**: a distributed agent orchestration framework in Go. Agents are JSON-defined workflows of tool calls, LLM calls, branches, sub-agents and LLM-supervised loops. An engine schedules each step onto a Redis-backed queue I built from scratch (ack/nack, capped retries), and workers run independent steps in parallel.
 
 **[toolcall-grpo](https://github.com/miggle711/toolcall-grpo)**: GRPO vs SFT for function calling on a 1.5B model. SFT won, reported with confidence intervals across 3 seeds.
 
