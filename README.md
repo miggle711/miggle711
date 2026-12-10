@@ -1,0 +1,49 @@
+# Hi, I'm Miguel
+
+AI and backend engineer and Ray contributor (4 merged PRs). Software Engineering graduate from Monash University Malaysia.
+I build LLM agents, retrieval systems and distributed backends in Python and Go, and I measure whether they work.
+
+[LinkedIn](https://www.linkedin.com/in/miguel-andre-varilla-383992279/)
+
+## Experience
+
+**Data Analytics Intern, [Cashku](https://cashku.my)** (Malaysian fintech) · Nov 2025 – Feb 2026
+
+- Built a Go pipeline that collects factsheets for 621 funds from 34 fund houses (worker pool, retries with backoff, SHA-256 dedup)
+- Deployed it on AWS (Fargate, Lambda, S3, Postgres), with Claude on Bedrock extracting structured data from the PDFs
+- Wrote NAV collectors covering about 2 million price records, and cleaned out outliers and duplicate share classes
+
+**Rollout Intern, [EDOTCO](https://www.edotcogroup.com)** (telecom tower infrastructure) · Nov 2024 – Feb 2025
+
+- Audited the tower loading database and traced impossible structural values to two input errors: dimensions in mm instead of m, and rooftop heights measured from the ground instead of the structure's base
+- Wrote an Office Script to automate copying data between tracking workbooks
+
+## Open source
+
+Merged into [Ray](https://github.com/ray-project/ray):
+
+- [#66950](https://github.com/ray-project/ray/pull/66950) **Train**: add `checkpoint_frequency` to `RayTrainReportCallback`
+- [#67813](https://github.com/ray-project/ray/pull/67813) **Train**: use `reinit="finish_previous"` for wandb
+- [#67844](https://github.com/ray-project/ray/pull/67844) **Serve**: copy the ASGI lifespan state into each request scope
+- [#68006](https://github.com/ray-project/ray/pull/68006) **Docs**: use the global batch size in the TensorFlow Train examples
+
+In review: Ray Serve [#68195](https://github.com/ray-project/ray/pull/68195), Ray Tune [#68345](https://github.com/ray-project/ray/pull/68345), vLLM-Omni [#9925](https://github.com/vllm-project/vllm-omni/pull/9925).
+[All my Ray PRs →](https://github.com/ray-project/ray/pulls?q=author%3Amiggle711)
+
+## Projects
+
+**[Shopwise](https://github.com/miggle711/shopwise)**: an ecommerce shopping agent (LangGraph, FastAPI, Elasticsearch, Redis, Postgres, Gemini) with search, cart, checkout and long-term customer memory.
+Measured retrieval quality (nDCG) to choose the search design, fixed memory extraction so stated preferences are saved (0/5 → 5/5), and cut the first request after a cold start from 30 s to 5 s. 290+ tests.
+
+**[Axon](https://github.com/miggle711/Axon)**: a distributed AI agent orchestration framework in Go, with a task queue built from scratch on Redis.
+Throughput scales almost linearly with workers: 8.8 runs/s with 1 worker, 34.5 runs/s with 4.
+
+**[toolcall-grpo](https://github.com/miggle711/toolcall-grpo)**: GRPO vs SFT for function calling on a 1.5B model. SFT won, reported with confidence intervals across 3 seeds.
+
+**[pycodekg](https://github.com/miggle711/pycodekg)**: turns a Python repository into a queryable knowledge graph, used as context for LLM test generation. Built for my final-year project.
+
+**[high-throughput-payments](https://github.com/miggle711/high-throughput-payments)**: Go microservices over Kafka with Postgres and Stripe, using a transactional outbox, idempotent consumers and saga-style compensation.
+
+## Stack
+
+Python · Go · LangGraph · FastAPI · PyTorch · Ray · Elasticsearch · Redis · Postgres · Kafka · Docker · AWS · GCP Cloud Run
