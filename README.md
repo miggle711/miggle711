@@ -4,6 +4,19 @@ I build LLM agents, search and backend services, mostly in Python and Go. I just
 
 **Right now I'm looking for AI or backend engineering roles.** Easiest way to reach me is [LinkedIn](https://www.linkedin.com/in/miguel-andre-varilla-383992279/).
 
+## Where I've worked
+
+**[Cashku](https://cashku.my)**, software engineering intern (Malaysian fintech), Nov 2025 – Feb 2026
+
+- Built a Go pipeline that pulls factsheets for 621 funds from 34 fund houses (worker pool, retries with backoff, SHA-256 dedup)
+- Ran it on AWS (Fargate, Lambda, S3, Postgres), with Claude on Bedrock pulling structured data out of the PDFs
+- Wrote NAV collectors for about 2 million price records, and cleaned out outliers and duplicate share classes
+
+**[EDOTCO](https://www.edotcogroup.com)**, rollout intern (telecom towers), Nov 2024 – Feb 2025
+
+- Tracked down impossible structural values in the tower loading database to two input mistakes: dimensions in mm instead of m, and rooftop heights measured from the ground instead of the structure's base
+- Wrote an Office Script to stop copying data between tracking workbooks by hand
+
 ## Things I've built
 
 **[Shopwise](https://github.com/miggle711/shopwise)**: a shopping agent that can search, manage a cart, check out and remember what you like. LangGraph, FastAPI, Elasticsearch, Redis, Postgres, Gemini.
@@ -29,19 +42,6 @@ Merged into [Ray](https://github.com/ray-project/ray):
 
 In review: Ray Serve [#68195](https://github.com/ray-project/ray/pull/68195), Ray Tune [#68345](https://github.com/ray-project/ray/pull/68345), vLLM-Omni [#9925](https://github.com/vllm-project/vllm-omni/pull/9925).
 [All my Ray PRs →](https://github.com/ray-project/ray/pulls?q=author%3Amiggle711)
-
-## Where I've worked
-
-**[Cashku](https://cashku.my)**, software engineering intern (Malaysian fintech), Nov 2025 – Feb 2026
-
-- Built a Go pipeline that pulls factsheets for 621 funds from 34 fund houses (worker pool, retries with backoff, SHA-256 dedup)
-- Ran it on AWS (Fargate, Lambda, S3, Postgres), with Claude on Bedrock pulling structured data out of the PDFs
-- Wrote NAV collectors for about 2 million price records, and cleaned out outliers and duplicate share classes
-
-**[EDOTCO](https://www.edotcogroup.com)**, rollout intern (telecom towers), Nov 2024 – Feb 2025
-
-- Tracked down impossible structural values in the tower loading database to two input mistakes: dimensions in mm instead of m, and rooftop heights measured from the ground instead of the structure's base
-- Wrote an Office Script to stop copying data between tracking workbooks by hand
 
 ## Stuff I use
 
