@@ -1,6 +1,6 @@
 # hey, I'm Miguel 👋
 
-I build LLM agents, search and backend services, mostly in Python and Go. I just graduated from Monash University Malaysia, and lately I've been contributing to Ray (5 PRs merged so far).
+I build LLM agents, search and backend services, mostly in Python and Go. I just graduated from Monash University Malaysia, and lately I've been contributing to Ray (6 PRs merged so far).
 
 **Right now I'm looking for AI or backend engineering roles.** Easiest way to reach me is [LinkedIn](https://www.linkedin.com/in/miguel-andre-varilla-383992279/).
 
@@ -43,6 +43,7 @@ Merged into [Ray](https://github.com/ray-project/ray):
 - [#67844](https://github.com/ray-project/ray/pull/67844) **Serve**: copy the ASGI lifespan state into each request scope
 - [#68006](https://github.com/ray-project/ray/pull/68006) **Docs**: use the global batch size in the TensorFlow Train examples
 - [#68195](https://github.com/ray-project/ray/pull/68195) **Serve**: hold `initial_replicas` as the floor only while `target_capacity` is below 100
+- [#69065](https://github.com/ray-project/ray/pull/69065) **Data**: read audio files on DataSource V2, with the sample type inferred from the files and a new `dtype=` argument
 
 In review: Ray Tune [#68345](https://github.com/ray-project/ray/pull/68345), vLLM-Omni [#9925](https://github.com/vllm-project/vllm-omni/pull/9925) and [#10615](https://github.com/vllm-project/vllm-omni/pull/10615).
 [All my Ray PRs →](https://github.com/ray-project/ray/pulls?q=author%3Amiggle711)
